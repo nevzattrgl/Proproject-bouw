@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="nl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Proproject | Algemene bouwwerken & renovatie</title>
+  <meta name="description" content="Proproject – algemene bouwwerken, renovatie, metselwerken, afbraak en nieuwbouw. Wij werken in heel Vlaanderen.">
+
+  <style>
+    :root{
+      --bg:#0b1220; --card:#111a2e; --text:#eaf0ff; --muted:#9fb0d0;
+      --accent:#4f8cff; --green:#22c55e; --border:rgba(255,255,255,.08);
+    }
+    *{box-sizing:border-box}
+    body{
+      margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;
+      background:var(--bg);color:var(--text);line-height:1.6
+    }
+    header{background:#0f172a;position:sticky;top:0;border-bottom:1px solid var(--border)}
+    .nav{max-width:1100px;margin:auto;padding:14px;display:flex;justify-content:space-between;align-items:center;gap:10px}
+    .brand{font-weight:900;font-size:20px}
+    .actions a{
+      margin-left:6px;padding:8px 14px;border-radius:999px;
+      border:1px solid var(--border);text-decoration:none;color:var(--text);font-weight:700
+    }
+    .primary{background:var(--accent)}
+    .green{background:var(--green)}
+    main{max-width:1100px;margin:auto;padding:30px 16px}
+    section{margin-bottom:40px}
+    h1{font-size:36px;margin-bottom:10px}
+    h2{margin-bottom:14px}
+    .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:16px}
+    .card{background:var(--card);padding:18px;border-radius:14px;border:1px solid var(--border)}
+    footer{text-align:center;color:var(--muted);padding:20px;font-size:14px}
+  </style>
+</head>
+
+<body>
+
+<header>
+  <div class="nav">
+    <div class="brand">PROPROJECT</div>
+    <div class="actions">
+      <a class="primary" href="tel:0473237472">Bel</a>
+      <a class="green" href="https://wa.me/32488639014">WhatsApp</a>
+      <a href="https://www.instagram.com/proproject0" target="_blank">Instagram</a>
+      <a href="https://www.facebook.com/share/17R6cVgoaf/?mibextid=wwXIfr" target="_blank">Facebook</a>
+    </div>
+  </div>
+</header>
+
+<main>
+
+<section>
+  <h1>Algemene bouwwerken & renovatie</h1>
+  <p>
+    Proproject is gespecialiseerd in renovaties, metselwerken, afbraak, gevelwerken en nieuwbouw.
+    <br><br>
+    <strong>Wij werken in heel Vlaanderen, van Temse tot Gent, Antwerpen en omliggende gemeenten.</strong>
+  </p>
+</section>
+
+<section>
+  <h2>Diensten</h2>
+  <div class="grid">
+    <div class="card">🧱 Metsel- & gevelwerken (Ytong, gevelsteen, renovatie & nieuwbouw)</div>
+    <div class="card">🏗️ Afbraakwerken, graafwerken & beton</div>
+    <div class="card">🏡 Renovatie, uitbreidingen & extra kamers</div>
+  </div>
+</section>
+
+<section>
+  <h2>Realisaties</h2>
+  <div class="grid">
+    <div class="card">Uitbouw / extra kamer – Temse</div>
+    <div class="card">Afbraak, graafwerken & beton – Bornem</div>
+    <div class="card">Heropbouw muur na stormschade – Buggenhout</div>
+    <div class="card">Gevelrenovatie met isolatie – Lokeren</div>
+    <div class="card">Nieuwbouw met isolatie & gevelsteen – Lokeren</div>
+  </div>
+  <p style="margin-top:14px">
+    👉 Bekijk meer foto’s op <a href="https://www.instagram.com/proproject0" target="_blank">Instagram</a> en
+    <a href="https://www.facebook.com/share/17R6cVgoaf/?mibextid=wwXIfr" target="_blank">Facebook</a>
+  </p>
+</section>
+
+<section>
+  <h2>Contact</h2>
+  <p>
+    📞 Telefonisch: <strong>0473 23 74 72</strong><br>
+    💬 WhatsApp: <strong>0488 63 90 14</strong><br>
+    📧 E-mail: <strong>proprojectt.22@gmail.com</strong>
+  </p>
+</section>
+
+</main>
+
+<footer>
+  © <span id="year"></span> Proproject – Algemene bouwwerken
+</footer>
+
+<script>
+  document.getElementById("year").textContent = new Date().getFullYear();
+</script>
+
+</body>
+</html>
